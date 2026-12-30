@@ -19,7 +19,7 @@
 **IEEE Transactions on Robotics (T-RO), 2026**
 
 [![arXiv](https://img.shields.io/badge/arXiv-2611.15981-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.15981)
-[![IEEE T-RO 2026](https://img.shields.io/badge/IEEE%20T--RO-2026-00629B?logo=ieee&logoColor=white)](https://arxiv.org/abs/2611.15981)
+[![IEEE T-RO 2026](https://img.shields.io/badge/IEEE%20T--RO-2026-00629B?logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/document/11821031/)
 [![Project page](https://img.shields.io/badge/Project-dexremo.github.io-2ea44f?logo=githubpages&logoColor=white)](https://dexremo.github.io)
 [![YouTube](https://img.shields.io/badge/YouTube-Video-FF0000?logo=youtube&logoColor=white)](https://youtu.be/4ot1Yy7es_o)
 
@@ -190,9 +190,10 @@ With R2, the simulation models' joint signs and fingertip sensor frame were corr
 @article{wang2026dexremo,
   title   = {DexRemo: A Force-Sensing Hand Platform and Task Suite for Contact-Rich Removal Manipulation},
   author  = {Wang, Liman and Zhong, Hanyang and Sun, Zhaole and Cao, Wenting and Jamil, Babar and Tyrrell, Andy and Luo, Shan and Zhu, Jihong},
-  journal = {arXiv preprint arXiv:2611.15981},
+  journal = {IEEE Transactions on Robotics},
   year    = {2026},
-  note    = {Accepted to IEEE Transactions on Robotics}
+  pages   = {1--20},
+  doi     = {10.1109/TRO.2026.3758964}
 }
 ```
 
